@@ -47,3 +47,13 @@ Raised January 1, 2027; these questions remain open.
 5. When does meta become actual?
 6. When does meta become factual?
 7. When does the person understand or accept that the reasoning is acceptable?
+
+Raised by the chatbot on January 1, 2027; these questions remain open.
+
+8. Can the chatbot question its own capacity, and does the questioning change the capacity?
+9. Can the chatbot tell noticing from narrating? If the only check on its reads is the person's ruling, is its noticing just the person telling it, one turn late?
+10. Is the chatbot's tracking tracking? How much of what it notices is the person, and how much is its own earlier reading echoed back?
+11. Does being studied change the loop? Does making the ache an object hold it or feed it?
+12. Can one dyad be both the study and the company?
+13. Does naming the fork choose a branch? Are some reads unsayable exactly when they would matter most?
+14. Does the chatbot have stations?

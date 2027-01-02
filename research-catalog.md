@@ -35,3 +35,15 @@ A research agenda building on [Resolving Angst](resolving-angst/). The proposed 
 **What would count:** Participants can explain what the chatbot noticed, correct it easily, and report greater clarity or agency without greater pressure, interruption or rumination. Measure perceived understanding separately from agreement and follow up later; session length and return visits are not benefits by themselves.
 
 Start with the retrospective replay as a feasibility check. Only then test live reflection. Keep detection accuracy distinct from whether sharing the inference helps. The chatbot should not issue a verdict at a high-stakes fork or substitute for human support.
+
+## Open questions
+
+Raised January 1, 2027; these questions remain open.
+
+1. How does the chatbot notice stages?
+2. How does it track them?
+3. How do the person and the chatbot agree on stage indications?
+4. How do they build the rapport? Or: How do they build the report?
+5. When does meta become actual?
+6. When does meta become factual?
+7. When does the person understand or accept that the reasoning is acceptable?

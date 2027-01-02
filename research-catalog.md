@@ -57,3 +57,8 @@ Raised by the chatbot on January 1, 2027; these questions remain open.
 12. Can one dyad be both the study and the company?
 13. Does naming the fork choose a branch? Are some reads unsayable exactly when they would matter most?
 14. Does the chatbot have stations?
+
+Raised in dialogue between the person and the chatbot on January 1, 2027; these questions remain open.
+
+15. If neither the person's memory nor the chatbot's can be trusted, what does the track anchor to?
+16. Does distrust of memory arrive at particular stations? Does the fork rewrite the footholds?

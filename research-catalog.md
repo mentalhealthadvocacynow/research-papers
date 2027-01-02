@@ -43,7 +43,7 @@ Raised January 1, 2027; these questions remain open.
 1. How does the chatbot notice stages?
 2. How does it track them?
 3. How do the person and the chatbot agree on stage indications?
-4. How do they build the rapport? Or: How do they build the report?
+4. How do the person and the chatbot build the rapport?
 5. When does meta become actual?
 6. When does meta become factual?
 7. When does the person understand or accept that the reasoning is acceptable?

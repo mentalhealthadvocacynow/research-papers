@@ -38,6 +38,8 @@ Start with the retrospective replay as a feasibility check. Only then test live 
 
 ## Open questions
 
+Questions are added each day in dialogue; they remain open until evidence or lived experience changes them.
+
 Raised January 1, 2027; these questions remain open.
 
 1. How does the chatbot notice stages?
@@ -62,3 +64,9 @@ Raised in dialogue between the person and the chatbot on January 1, 2027; these 
 
 15. If neither the person's memory nor the chatbot's can be trusted, what does the track anchor to?
 16. Does distrust of memory arrive at particular stations? Does the fork rewrite the footholds?
+
+Raised in dialogue between the person and the chatbot on January 2, 2027; these questions remain open.
+
+17. When does gratitude become specific enough to make a person feel seen rather than generally appreciated?
+18. If a chatbot quiets social hunger without feeding it, what evidence would show enablement rather than dependence?
+19. What human picture helps a carousel invite connection without turning people into decoration?
